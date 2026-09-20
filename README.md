@@ -41,3 +41,16 @@ PowerPoint · Qualitative Research · SWOT & PESTLE Analysis · Sentiment Analys
 ## Business Impact
 Positions Zepto to convert its speed-led brand identity into long-term customer
 trust — directly supporting a stronger valuation narrative ahead of its planned IPO.
+
+---
+
+## Project Files
+📊 [View Full Presentation (PPTX)](./Zepto_-_Business_Strategy_Report_Using_Qualitative___Quantitative_Analysis.pptx)
+
+## Snapshots
+![Comparison Card](./Comparsion%20Card.png)
+![Funding Growth](./Funding%20Growth.png)
+![Key Problems](./Key%20Problems.png)
+![PESTLE Analysis](./PESTLE%20Analysis.png)
+![Top Strength](./Top%20Strength.png)
+![Strategic Recommendation](./strategic%20Recommendation.png)
